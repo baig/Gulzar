@@ -686,6 +686,7 @@ Feature rlig {
     Substitute [BEisd1 TEisd1] [sdb tdb ddb] TEm3 ([sdb.two ddb.two tdb.two]) [ALIFf1 ALIFf2 DALf1 HAYCf1 HAYCf2 GAFf1 KAFf1 LAM_ALIFf1] -> [sdb ddb tdb]; # پیدا
     Substitute [BEisd1 TEisd1] [sdb tdb ddb] TEm3 ([sdb.two ddb.two tdb.two]) -> [sdb.one ddb.one tdb.one]; # پیدا
     Substitute tdb TEm16 ([ddb.two tdb.two]) @long_re -> [ddb tdb];
+    Substitute @DOTi ([ddb tdb]) /HAYCm/ haydb -> [ddb.one tdb.one]; # تریہݨ - fixes #103
   };
 
   Routine OtherFixes2 {
