@@ -553,7 +553,7 @@ Routine AtHeight500pos {
 
     Chain (@alif_like [BEi6 TEi6] ^OpenSmallSpace); # اپر
     Chain (@alif_like [BEi16 TEi16] ^DoNothingPos); # اپر
-    Chain (@alif_like @BEi ^OpenTinySpace @dots); # ابلین
+    Chain (@alif_like @BEi ^OpenSmallSpace @dots); # ابلن ابلین - fixes #102
     Chain (@alif_like /TOEi/ ^OpenTinySpace); # اطمینا
 
     Chain (@long_re [BEi16 TEi16] ^Tighten @dots_two); # تحریر
