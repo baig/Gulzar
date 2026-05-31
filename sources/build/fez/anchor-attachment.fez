@@ -687,6 +687,9 @@ Feature rlig {
     Substitute [BEisd1 TEisd1] [sdb tdb ddb] TEm3 ([sdb.two ddb.two tdb.two]) -> [sdb.one ddb.one tdb.one]; # پیدا
     Substitute tdb TEm16 ([ddb.two tdb.two]) @long_re -> [ddb tdb];
     Substitute @DOTi ([ddb tdb]) /HAYCm/ haydb -> [ddb.one tdb.one]; # تریہݨ - fixes #103
+    # Ensure initial beh dot stays above medial yeh dots - fixes #112
+    Substitute [BEisd1 TEisd1] ([sdb.one]) /[BT]Em/ [ddb tdb] -> sdb;
+    Substitute [BEisd1 TEisd1] ([sdb.two]) /[BT]Em/ [ddb tdb] -> sdb;
   };
 
   Routine OtherFixes2 {
