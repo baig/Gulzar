@@ -358,6 +358,7 @@ Routine AtHeight0pos {
     Chain (@long_re sda @BEi ^OpenSmallSpace @dots); # مر یہ / سر جہا / سر چہا
     Chain (@long_re ^ClearUpperDots sda @inits); # شیزگا
     Chain (@vao_like SINi10 ^OpenTinySpace); # متوسط
+    Chain (@vao_like @JIMi ^OpenSmallSpace /HAYCm/); # وچہا - fixes #114
     Chain (@vao_like @JIMi ^TightenSlightly); # کوچک
     Chain ([@vao_like @dal_like] LAMi4 ^OpenSmallSpace); # زلف
     Chain ([@vao_like @dal_like] [sda dda] LAMi4 ^OpenSmallSpace); # زلف
