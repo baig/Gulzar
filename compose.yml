@@ -1,0 +1,8 @@
+services:
+  just:
+    build:
+      context: .
+      dockerfile: Containerfile
+    volumes:
+      - ./fonts:/src/fonts
+    working_dir: /src

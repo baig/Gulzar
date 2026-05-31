@@ -1,0 +1,3 @@
+- [ ] Translate `Makefile` to `justfile` with bash as the shell.
+- [ ] Add a Containerfile for building fonts with that justfile
+- [ ] Add a `compose.yml` file that lets me build artefacts with this command: `docker compose run --rm just build`
