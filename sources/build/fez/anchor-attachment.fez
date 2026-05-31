@@ -390,6 +390,7 @@ Routine AtHeight200pos {
     Chain ([@dal_like @vao_like] @JIMi ^OpenTinySpace [sdb tdb]); # ہ چم
 
     Chain (@vao_like [BEi10 TEi10] ^OpenSmallSpace [@dots @dots_one]); # کچھ بصر
+    Chain (@vao_like HAMZA_ABOVE /[KG]AFi/ ^OpenSmallSpace); # جاؤگیاں - fixes #106
     Chain (@vao_like HAMZA_ABOVE @BEi ^OpenTinySpace);
 
     Chain ([@dal_like @vao_like] [TEi6 BEi6] @dots ^DoNothingPos); # کر یہُو
