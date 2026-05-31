@@ -506,13 +506,12 @@ Routine AtHeight400pos {
     Chain (@vao_like /HAYCi/ ^OpenTinySpace @dots); # وہبل
     Chain (@dal_like /HAYCi/ ^OpenMediumSpace @dots); # رہق
 
-    Chain (@dal_like        /MIMi/ ^TightenSlightly); # زمین
-
     Chain (@vao_like        FEi4 ^OpenTinySpace); # توقفگا
 
     Chain (@vao_like        /SADi/ ^Tighten [AINf1 JIMf1]); # وضع
     Chain (@vao_like        /SADi/ ^OpenTinySpace); # و صحنه
     Chain (@vao_like        /SINi10/ ^OpenTinySpace); # لوسطى
+    Chain (@dal_like        /MIMi/ ^OpenTinySpace); # زمین - fixes #113
     Chain (@kaf_like        /SADi/ ^OpenTinySpace); # یت صحنه
 
     Chain (@kaf_like        @DOTi ^OpenSmallSpace tdb); # نہ پڑ
