@@ -576,6 +576,7 @@ Routine AtHeight500pos {
     Chain ([@isols @finas] [MIMi5 MIMi7] ^OpenSpace @DOTm @dots); # ومچھا
     Chain ([@isols @finas] @dots [MIMi5 MIMi7] ^OpenSpace @DOTm @dots ); # ومچھا
     Chain ([@isols @finas] @dots @DOTi ^OpenSpace ); # ومچھا
+    Chain (@dal_like /AINi/ ^OpenBigSpace); # غژغژان - fixes #116
     Chain ([@dal_like @vao_like] ^ClearUpperDots); # ڈیمو
 } IgnoreLigatures UseMarkFilteringSet [@dots sdb.one ddb.one tdb.one @dots_two];
 
@@ -620,6 +621,7 @@ Routine AtHeight600pos {
     Chain ([@isols @finas] [MIMi5 MIMi7] ^OpenTinySpace @DOTm sdb); # جومُجھ
     Chain ([@isols @finas] [MIMi5 MIMi7] ^OpenMediumSpace @DOTm [ddb tdb]); # ومچھا
     Chain ([@isols @finas] @dots [MIMi5 MIMi7] ^OpenTinySpace @DOTm @dots ); # جومُجھ
+    Chain (@dal_like /AINi/ ^OpenBigSpace); # غژغژان - fixes #116
     Chain ([@dal_like @vao_like] ^ClearUpperDots); # ڈیمو
 }  IgnoreLigatures UseMarkFilteringSet [@dots sdb.one ddb.one tdb.one toeda HAMZA_ABOVE MADDA];
 
