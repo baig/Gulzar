@@ -615,6 +615,7 @@ Routine AtHeight600pos {
 
     Chain /TOE|LAM/ ([JIMf1 CH_YEf1] @JIMi ^OpenSmallSpace); # سطح خطخطی
 
+    Chain (@vao_like toeda /HAYAi/ ^OpenSmallSpace); # ڈھہݨ - fixes #104
     Chain ([@isols @finas] [toeda HAMZA_ABOVE] @DOTi ^OpenBigSpace @dots); # اچھّی / ڈیجیٹل
     Chain ([@isols @finas] [MIMi5 MIMi7] ^OpenTinySpace @DOTm sdb); # جومُجھ
     Chain ([@isols @finas] [MIMi5 MIMi7] ^OpenMediumSpace @DOTm [ddb tdb]); # ومچھا
