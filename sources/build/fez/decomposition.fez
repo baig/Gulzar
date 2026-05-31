@@ -39,6 +39,7 @@ Feature ccmp {
     Substitute alefHamzabelow-ar -> ALIFu1 HAMZA_BELOW;
     Substitute alefWasla-ar -> ALIFu1 HAMZA_WASL;
     Substitute hehgoalHamzaabove-ar -> HAYCu1 HAMZA_ABOVE;
+    Substitute hehHamzaabove-ar -> HAYCu1 HAMZA_ABOVE; # U+06C0 Persian hamza ha - fixes #110
     Substitute u-ar -> VAOu1 DAMMA;
     Substitute ve-ar -> VAOu1 tda;
     Substitute dalTwodotsverticalbelowTah-ar -> DALu1 ddvb toeda;

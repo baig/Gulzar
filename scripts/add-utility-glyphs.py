@@ -89,6 +89,25 @@ for mark in below_marks:
         mark_glyph.storeSubCategory = True
         gsfont.glyphs.append(mark_glyph)
 
+# Add U+06C0 (heh with yeh above / Persian hamza ha) as a duplicate of
+# hehgoalHamzaabove-ar (U+06C2) if not already present. Fixes #110.
+heh_hamza_name = "hehHamzaabove-ar"
+if heh_hamza_name not in gsfont.glyphs:
+    source_glyph = gsfont.glyphs["hehgoalHamzaabove-ar"]
+    if source_glyph:
+        print("Adding", heh_hamza_name, "(U+06C0)")
+        new_glyph = glyphsLib.GSGlyph(heh_hamza_name)
+        new_glyph.unicode = "06C0"
+        for layer in source_glyph.layers:
+            new_layer = glyphsLib.GSLayer()
+            new_layer.layerId = layer.layerId
+            new_layer.associatedMasterId = layer.associatedMasterId
+            new_layer.components = [glyphsLib.GSComponent(source_glyph, (0, 0))]
+            new_layer.width = layer.width
+            new_glyph.layers.append(new_layer)
+        new_glyph.category = "Letter"
+        new_glyph.storeCategory = True
+        gsfont.glyphs.append(new_glyph)
 
 gsfont.format_version = 3 # Save as v3 to let Rust read it
 gsfont.save(args.output)
